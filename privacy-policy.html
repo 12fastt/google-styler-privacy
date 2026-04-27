@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Google Styler</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f5f3ef;
+      --surface: #ffffff;
+      --ink: #1a1814;
+      --ink-light: #6b6760;
+      --accent: #2d6a4f;
+      --accent-pale: #e8f3ed;
+      --border: #e2ddd6;
+      --rule: 1px solid var(--border);
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--surface);
+      border-bottom: var(--rule);
+      padding: 3rem 2rem 2.5rem;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-pale);
+      color: var(--accent);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.9rem;
+      border-radius: 2rem;
+      margin-bottom: 1.2rem;
+    }
+
+    header h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.15;
+      margin-bottom: 0.6rem;
+    }
+
+    header .sub {
+      color: var(--ink-light);
+      font-size: 0.9rem;
+    }
+
+    /* ── Layout ── */
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 2rem 6rem;
+    }
+
+    /* ── Sections ── */
+    section {
+      background: var(--surface);
+      border: var(--rule);
+      border-radius: 12px;
+      padding: 2rem 2.2rem;
+      margin-bottom: 1.2rem;
+    }
+
+    section h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    section h2 .num {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.8rem;
+      height: 1.8rem;
+      border-radius: 50%;
+      background: var(--accent-pale);
+      color: var(--accent);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+
+    section p {
+      color: var(--ink);
+      font-size: 0.95rem;
+      margin-bottom: 0.8rem;
+    }
+
+    section p:last-child { margin-bottom: 0; }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: var(--accent-pale);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.2rem;
+      margin: 1rem 0;
+      font-size: 0.92rem;
+      color: #1a3d2e;
+    }
+
+    /* ── Tag list ── */
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.8rem;
+    }
+
+    .tag {
+      background: var(--bg);
+      border: var(--rule);
+      border-radius: 6px;
+      padding: 0.3rem 0.8rem;
+      font-size: 0.82rem;
+      color: var(--ink-light);
+      font-weight: 400;
+    }
+
+    /* ── Contact section ── */
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: var(--bg);
+      border: var(--rule);
+      border-radius: 10px;
+      padding: 1rem 1.2rem;
+      margin-top: 0.8rem;
+    }
+
+    .contact-card .icon {
+      font-size: 1.5rem;
+    }
+
+    .contact-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--ink-light);
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--ink-light);
+      font-size: 0.8rem;
+      border-top: var(--rule);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    hr { border: none; border-top: var(--rule); margin: 1.2rem 0; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Chrome Extension</div>
+  <h1>Privacy Policy<br>Google Styler</h1>
+  <p class="sub">Effective Date: April 27, 2026 &nbsp;·&nbsp; Version 8.5</p>
+</header>
+
+<main>
+
+  <!-- 1. Overview -->
+  <section>
+    <h2><span class="num">1</span> Overview</h2>
+    <p>Google Styler ("the Extension") is a Chrome browser extension that lets you customize the appearance of Google's homepage and your new tab page by changing colors and setting a custom background image or video.</p>
+    <div class="highlight">
+      <strong>Short version:</strong> Everything stays on your device. We collect no personal data, send nothing to any server, and have no analytics or tracking of any kind.
+    </div>
+  </section>
+
+  <!-- 2. Data We Collect -->
+  <section>
+    <h2><span class="num">2</span> Data We Collect</h2>
+    <p>The Extension stores the following data exclusively in your browser's local storage (<code>chrome.storage.local</code>):</p>
+    <div class="tag-list">
+      <span class="tag">Color preferences</span>
+      <span class="tag">Background image / video (base64)</span>
+      <span class="tag">Brightness &amp; blur settings</span>
+      <span class="tag">Custom shortcut links</span>
+      <span class="tag">Feature toggle states</span>
+    </div>
+    <hr />
+    <p>This data never leaves your device. It is stored locally by Chrome and is only used to apply your chosen styles the next time you open Google or a new tab.</p>
+  </section>
+
+  <!-- 3. Data We Do Not Collect -->
+  <section>
+    <h2><span class="num">3</span> Data We Do Not Collect</h2>
+    <p>The Extension does <strong>not</strong> collect, store, transmit, or share:</p>
+    <div class="tag-list">
+      <span class="tag">❌ Browsing history</span>
+      <span class="tag">❌ Search queries</span>
+      <span class="tag">❌ IP address</span>
+      <span class="tag">❌ Device identifiers</span>
+      <span class="tag">❌ Cookies</span>
+      <span class="tag">❌ Crash reports</span>
+      <span class="tag">❌ Analytics or usage data</span>
+      <span class="tag">❌ Any personally identifiable information</span>
+    </div>
+  </section>
+
+  <!-- 4. Permissions -->
+  <section>
+    <h2><span class="num">4</span> Permissions &amp; Why We Need Them</h2>
+    <p>The Extension requests the following Chrome permissions. Each one is strictly necessary for core functionality:</p>
+    <hr />
+    <p><strong>storage</strong> — Saves your color choices, background, and shortcut links locally in your browser.</p>
+    <hr />
+    <p><strong>scripting</strong> — Applies your chosen styles to the Google homepage by injecting CSS. Styles are applied locally and nothing is sent externally.</p>
+    <hr />
+    <p><strong>tabs</strong> — Checks whether the current active tab is the Google homepage before applying styles. No tab data is recorded or transmitted.</p>
+    <hr />
+    <p><strong>Host permission: google.com</strong> — Required to inject styles only on Google's homepage. The Extension does not access any other website.</p>
+  </section>
+
+  <!-- 5. New Tab Override -->
+  <section>
+    <h2><span class="num">5</span> New Tab Page</h2>
+    <p>The Extension replaces Chrome's default new tab page with a custom page that includes a search bar and optional shortcuts. This page:</p>
+    <p>— Runs entirely locally within your browser<br />
+       — Makes no external network requests except to load shortcut favicons from <code>google.com/s2/favicons</code><br />
+       — Does not track which shortcuts you click or what you search</p>
+    <div class="highlight">
+      You can disable the new tab override at any time by removing the Extension from Chrome.
+    </div>
+  </section>
+
+  <!-- 6. Third Parties -->
+  <section>
+    <h2><span class="num">6</span> Third-Party Services</h2>
+    <p>The Extension does not integrate with, send data to, or load scripts from any third-party analytics, advertising, or tracking services.</p>
+    <p>The only external request made is favicon loading via <code>https://www.google.com/s2/favicons</code> when displaying shortcut icons on the new tab page. This is a standard Google service and is subject to Google's own privacy policy.</p>
+  </section>
+
+  <!-- 7. Children -->
+  <section>
+    <h2><span class="num">7</span> Children's Privacy</h2>
+    <p>The Extension does not collect any information from any user, including children under the age of 13. There are no accounts, no registration, and no data transmission of any kind.</p>
+  </section>
+
+  <!-- 8. Changes -->
+  <section>
+    <h2><span class="num">8</span> Changes to This Policy</h2>
+    <p>If this Privacy Policy is updated, the new version will be published on the Chrome Web Store listing page. The effective date at the top of this document will be updated accordingly. Continued use of the Extension after changes constitutes acceptance of the updated policy.</p>
+  </section>
+
+  <!-- 9. Contact -->
+  <section>
+    <h2><span class="num">9</span> Contact</h2>
+    <p>If you have any questions or concerns about this Privacy Policy, please reach out via the Chrome Web Store support tab on the Extension's listing page.</p>
+    <div class="contact-card">
+      <span class="icon">🛡️</span>
+      <p>This extension is designed with privacy as a core principle. No servers. No tracking. No data collection — ever.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Google Styler &nbsp;·&nbsp; All rights reserved &nbsp;·&nbsp; Version 8.5
+</footer>
+
+</body>
+</html>
